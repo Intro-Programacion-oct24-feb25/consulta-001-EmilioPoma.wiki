@@ -1,5 +1,11 @@
 # La Virtualización: 
-La virtualización es la tecnología que nos permite crear sistemas, englobando servidores, equipos de trabajo, dispositivos de almacenamiento, entre otros, los cuales no estén atados a un servidor físico en especifico. La utilización de estas tecnologías de virtualización nos traen distintos beneficios:
+La virtualización es la tecnología que nos permite crear sistemas, englobando servidores, equipos de trabajo, dispositivos de almacenamiento, entre otros, los cuales no estén atados a un servidor físico en especifico. 
+
+Así mismo tenemos otras definiciones de virtualización, como por ejemplo VMware declara que: "La virtualización es una tecnología probada de software que permite ejecutar múltiples sistemas operativos y aplicaciones simultáneamente en un mismo servidor.".
+
+La compañía de Marketing Tech-target nos dice que: "Virtualización es la creación de una versión virtual (en lugar de real) de algo, como un sistema operativo, un servidor, un dispositivo de almacenamiento o recursos de red.".
+
+La utilización de estas tecnologías de virtualización nos traen distintos beneficios:
 
 * Consolidación de recursos:  
 Ejecuta distintos sistemas en un mismo servidor físico de manera simultanea. 
@@ -18,6 +24,9 @@ Al contar con varias instancias de trabajo dentro del mismo servidor, podemos re
 
 * Emulación:
 Podemos emular diferente Hardware, permitiéndonos ejecutar programas y servicios que no funcionarían en equipos corrientes. 
+
+## Tipos de Virtualización:
+
 
 # ¿Qué es Docker?
 Docker es una plataforma de código abierto la cual fue diseñada con la finalidad de que desarrolladores y administradores de sistemas puedan desarrollar, enviar y ejecutar aplicaciones distribuidas en contenedores capaces de ejecutarse en cualquier entorno como desarrollo, prueba o producción. Los contenedores empaquetan todo lo necesario para que uno o mas procesos funcionen con todo lo que requieran para ejecutarse de manera adecuada como por ejemplo, el código, herramientas del sistema, librerías del sistema, entre otros. Esto nos garantiza que nuestra aplicación siempre se podrá ejecutar, sin depender del entorno en el que se quiera desplegar, siendo necesario únicamente tener instalado Docker dentro de la otra maquina, sin tener problemas con el entorno de ejecución. 
