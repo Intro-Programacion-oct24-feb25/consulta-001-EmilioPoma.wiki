@@ -17,6 +17,7 @@ Permite la comunicación entre instancias del mismo servidor, en caso de un erro
 Al contar con varias instancias de trabajo dentro del mismo servidor, podemos repartir la carga de trabajo entre distintos servidores.
 
 * Emulación:
+
 Podemos emular diferente Hardware, permitiéndonos ejecutar programas y servicios que no funcionarían en equipos corrientes. 
 
 # ¿Qué es Docker?
