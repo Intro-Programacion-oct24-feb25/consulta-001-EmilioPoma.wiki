@@ -1,12 +1,23 @@
 # La Virtualización: 
 La virtualización es la tecnología que nos permite crear sistemas, englobando servidores, equipos de trabajo, dispositivos de almacenamiento, entre otros, los cuales no estén atados a un servidor físico en especifico. La utilización de estas tecnologías de virtualización nos traen distintos beneficios:
 
-* Consolidación de recursos:  Ejecuta distintos sistemas en un mismo servidor físico de manera simultanea. 
-* Migración:  Nos permite almacenar un sistema en un único fichero, transportar a otro lugar, realizar copias de seguridad y ejecutar en diferentes servidores físicos.
-*  Detección y recuperación de errores:  En el caso de que un sistema deje de funcionar correctamente, nos permite detectar un problema y generar una nueva instancia que continúe el trabajo. 
-* Sistemas redundantes:  Permite la comunicación entre instancias del mismo servidor, en caso de un error con la instancia principal, se puede retomar la actividad sin contratiempos.
-* Balance de carga:  Al contar con varias instancias de trabajo dentro del mismo servidor, podemos repartir la carga de trabajo entre distintos servidores.
-* Emulación:  Podemos emular diferente Hardware, permitiéndonos ejecutar programas y servicios que no funcionarían en equipos corrientes. 
+* Consolidación de recursos:  
+Ejecuta distintos sistemas en un mismo servidor físico de manera simultanea. 
+
+* Migración:  
+Nos permite almacenar un sistema en un único fichero, transportar a otro lugar, realizar copias de seguridad y ejecutar en diferentes servidores físicos.
+
+*  Detección y recuperación de errores:  
+En el caso de que un sistema deje de funcionar correctamente, nos permite detectar un problema y generar una nueva instancia que continúe el trabajo. 
+
+* Sistemas redundantes:  
+Permite la comunicación entre instancias del mismo servidor, en caso de un error con la instancia principal, se puede retomar la actividad sin contratiempos.
+
+* Balance de carga:  
+Al contar con varias instancias de trabajo dentro del mismo servidor, podemos repartir la carga de trabajo entre distintos servidores.
+
+* Emulación:
+Podemos emular diferente Hardware, permitiéndonos ejecutar programas y servicios que no funcionarían en equipos corrientes. 
 
 # ¿Qué es Docker?
 Docker es una plataforma de código abierto la cual fue diseñada con la finalidad de que desarrolladores y administradores de sistemas puedan desarrollar, enviar y ejecutar aplicaciones distribuidas en contenedores capaces de ejecutarse en cualquier entorno como desarrollo, prueba o producción. Los contenedores empaquetan todo lo necesario para que uno o mas procesos funcionen con todo lo que requieran para ejecutarse de manera adecuada como por ejemplo, el código, herramientas del sistema, librerías del sistema, entre otros. Esto nos garantiza que nuestra aplicación siempre se podrá ejecutar, sin depender del entorno en el que se quiera desplegar, siendo necesario únicamente tener instalado Docker dentro de la otra maquina, sin tener problemas con el entorno de ejecución. 
