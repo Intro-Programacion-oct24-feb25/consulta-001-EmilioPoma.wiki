@@ -65,6 +65,18 @@ Docker es una plataforma de código abierto la cual fue diseñada con la finalid
 
 Docker se ha convertido en una plataforma líder en cuanto a contenedores se refiere. Los contenedores que ofrece Docker poseen ventajas como lo son la eficiencia, la portabilidad y la escalabilidad, por mencionar algunos. Gracias que los contenedores Docker comparten el kernel del sistema operativo son mas livianos y requieren menos recursos en comparación a las VMs. Otra ventaja de Docker es que simplifica la gestión de aplicaciones y como se menciono antes, sus dependencias, garantizando la coherencia de la aplicación en distintos entornos. 
 
+BIBLIOGRAFIA:
+
+(S/f). Ujaen.es. Recuperado el 15 de octubre de 2024, de https://crea.ujaen.es/bitstream/10953.1/6129/1/Lopez-Chica_David.pdf
+
+Sanjuán, M. D. (s/f). MEMORIA PRESENTADA POR: Upv.es. Recuperado el 15 de octubre de 2024, de https://riunet.upv.es/bitstream/handle/10251/115916/Dom%c3%adnguez%20-%20Virtualizaci%c3%b3n%20mediante%20entornos%20Open%20Source.pdf?sequence=1&isAllowed=y
+
+(S/f-b). Edu.co. Recuperado el 15 de octubre de 2024, de https://repository.unad.edu.co/bitstream/handle/10596/59287/jcleondi.pdf?sequence=1&isAllowed=y
+
+
+
+
+
 
 
 
