@@ -1,4 +1,9 @@
 # La Virtualización: 
+La virtualización es la tecnología que nos permite crear sistemas, englobando servidores, equipos de trabajo, dispositivos de almacenamiento, entre otros, los cuales no estén atados a un servidor físico en especifico. La utilización de estas tecnologías de virtualización nos traen distintos beneficios:
+
+* ** Consolidación de recursos: ** Ejecuta distintos sistemas en un mismo servidor físico de manera simultanea. 
+* **Migración: **: Nos permite almacenar un sistema en un único fichero, transportar a otro lugar, realizar copias de seguridad y ejecutar en diferentes servidores físicos.
+*  **Detección y recuperación de errores: ** En el caso de que un sistema deje de funcionar correctamente, nos permite detectar un problema y generar una nueva instancia que continúe el trabajo. 
 
 
 
